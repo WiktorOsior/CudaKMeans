@@ -7,6 +7,9 @@
 #include "naiveKmeans.cuh"
 #include "cpuKMeans.h"
 #include "optimalKMeans.cuh"
+#ifdef KMEANS_ENABLE_GUI
+#include "viewer.h"
+#endif
 void usage() {
     printf("KMeans {txt|bin} {gpu1|gpu2|cpu} input_file output_file");
 }
@@ -90,5 +93,10 @@ int main(int argc, char **argv) {
            std::chrono::duration<double>(Clock::now() - phase_start).count());
     printf("Total execution time: %.3f seconds\n",
            std::chrono::duration<double>(Clock::now() - total_start).count());
+#ifdef KMEANS_ENABLE_GUI
+    if (d == 3) {
+        return showClusters3D(N, k, data.get(), clusters.data());
+    }
+#endif
     return 0;
 }

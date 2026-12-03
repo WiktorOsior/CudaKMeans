@@ -1,6 +1,7 @@
 /.idea/
 /.vs/
 /cmake-build-*/
+/cmake-build-gui/
 /build/
 /build-*/
 /out/
@@ -8,6 +9,7 @@
 /results/
 /tmp/
 /output/
+/tests/
 /CMakeUserPresets.json
 /CMakeSettings.json
 __pycache__/
