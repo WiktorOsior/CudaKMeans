@@ -1,0 +1,14 @@
+/.idea/
+/.vs/
+/cmake-build-*/
+/build/
+/build-*/
+/out/
+/data/
+/results/
+/tmp/
+/output/
+/CMakeUserPresets.json
+/CMakeSettings.json
+__pycache__/
+*.py[cod]
